@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Customer Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f1f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    form {
+      background: #fff;
+      padding: 20px;
+      width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 3px 7px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      color: #4abee5;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #59aedf;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #4dc5d2;
+    }
+  </style>
+</head>
+<body>
+
+<form>
+  <h2>Customer Registration</h2>
+  <label>Full Name</label>
+  <input type="text" placeholder="Enter your full name" required>
+
+  <label>Email</label>
+  <input type="email" placeholder="Enter your email" required>
+
+  <label>Password</label>
+  <input type="password" placeholder="Enter your password" required>
+
+  <label>Phone Number</label>
+  <input type="tel" placeholder="+2547xxxxxxx" required>
+
+  <label>Address</label>
+  <input type="text" placeholder="Enter your address">
+
+  <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
